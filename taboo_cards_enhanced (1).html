@@ -1,0 +1,29 @@
+
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+body { font-family: Arial, sans-serif; background: #f2f2f2; }
+.card {
+    background: white; width: 300px; padding: 15px; margin: 15px;
+    border-radius: 12px; box-shadow: 0 0 10px #888;
+    display: inline-block; vertical-align: top;
+}
+.hidden-name { cursor:pointer; background:#0077cc; color:white; padding:10px;
+    border-radius:8px; text-align:center; }
+.tips li { font-weight:bold; color:#cc0000; }
+.tips { display:none; }
+</style>
+<script>
+function reveal(id){
+  document.getElementById('name_'+id).style.display='block';
+  document.getElementById('btn_'+id).style.display='none';
+}
+function showTips(id){
+  document.getElementById('tips_'+id).style.display='block';
+}
+</script>
+</head>
+<body>
+<h1 style='text-align:center;'>🌍 Interactive Taboo Cards – Enhanced Edition</h1>
+<div class='card'><div id='btn_0' class='hidden-name' onclick='reveal(0)'>Mostrar Cidade</div><h2 id='name_0' style='display:none;'>New York</h2><button onclick='showTips(0)'>Mostrar Dicas</button><ul class='tips' id='tips_0'><li>❌ USA</li><li>❌ Statue</li><li>❌ Liberty</li><li>❌ Times Square</li><li>❌ Big Apple</li></ul></div><div class='card'><div id='btn_1' class='hidden-name' onclick='reveal(1)'>Mostrar Cidade</div><h2 id='name_1' style='display:none;'>Paris</h2><button onclick='showTips(1)'>Mostrar Dicas</button><ul class='tips' id='tips_1'><li>❌ Eiffel Tower</li><li>❌ France</li><li>❌ Romance</li><li>❌ Louvre</li><li>❌ Lights</li></ul></div><div class='card'><div id='btn_2' class='hidden-name' onclick='reveal(2)'>Mostrar Cidade</div><h2 id='name_2' style='display:none;'>London</h2><button onclick='showTips(2)'>Mostrar Dicas</button><ul class='tips' id='tips_2'><li>❌ England</li><li>❌ Big Ben</li><li>❌ Rain</li><li>❌ Red Bus</li><li>❌ Bridge</li></ul></div><div class='card'><div id='btn_3' class='hidden-name' onclick='reveal(3)'>Mostrar Cidade</div><h2 id='name_3' style='display:none;'>Tokyo</h2><button onclick='showTips(3)'>Mostrar Dicas</button><ul class='tips' id='tips_3'><li>❌ Japan</li><li>❌ Technology</li><li>❌ Anime</li><li>❌ Shibuya</li><li>❌ Sushi</li></ul></div><div class='card'><div id='btn_4' class='hidden-name' onclick='reveal(4)'>Mostrar Cidade</div><h2 id='name_4' style='display:none;'>Sydney</h2><button onclick='showTips(4)'>Mostrar Dicas</button><ul class='tips' id='tips_4'><li>❌ Australia</li><li>❌ Opera House</li><li>❌ Harbour Bridge</li><li>❌ Beach</li><li>❌ Kangaroo</li></ul></div><div class='card'><div id='btn_5' class='hidden-name' onclick='reveal(5)'>Mostrar Cidade</div><h2 id='name_5' style='display:none;'>Rome</h2><button onclick='showTips(5)'>Mostrar Dicas</button><ul class='tips' id='tips_5'><li>❌ Italy</li><li>❌ Colosseum</li><li>❌ Ancient</li><li>❌ Gladiator</li><li>❌ Pasta</li></ul></div><div class='card'><div id='btn_6' class='hidden-name' onclick='reveal(6)'>Mostrar Cidade</div><h2 id='name_6' style='display:none;'>Dubai</h2><button onclick='showTips(6)'>Mostrar Dicas</button><ul class='tips' id='tips_6'><li>❌ Burj Khalifa</li><li>❌ Desert</li><li>❌ Luxury</li><li>❌ Shopping Mall</li><li>❌ Hot</li></ul></div><div class='card'><div id='btn_7' class='hidden-name' onclick='reveal(7)'>Mostrar Cidade</div><h2 id='name_7' style='display:none;'>Toronto</h2><button onclick='showTips(7)'>Mostrar Dicas</button><ul class='tips' id='tips_7'><li>❌ Canada</li><li>❌ CN Tower</li><li>❌ Cold</li><li>❌ Niagara</li><li>❌ Maple</li></ul></div><div class='card'><div id='btn_8' class='hidden-name' onclick='reveal(8)'>Mostrar Cidade</div><h2 id='name_8' style='display:none;'>Rio de Janeiro</h2><button onclick='showTips(8)'>Mostrar Dicas</button><ul class='tips' id='tips_8'><li>❌ Brazil</li><li>❌ Christ the Redeemer</li><li>❌ Carnival</li><li>❌ Beach</li><li>❌ Samba</li></ul></div><div class='card'><div id='btn_9' class='hidden-name' onclick='reveal(9)'>Mostrar Cidade</div><h2 id='name_9' style='display:none;'>Cairo</h2><button onclick='showTips(9)'>Mostrar Dicas</button><ul class='tips' id='tips_9'><li>❌ Egypt</li><li>❌ Pyramids</li><li>❌ Nile</li><li>❌ Desert</li><li>❌ Pharaoh</li></ul></div><div class='card'><div id='btn_10' class='hidden-name' onclick='reveal(10)'>Mostrar Cidade</div><h2 id='name_10' style='display:none;'>Beijing</h2><button onclick='showTips(10)'>Mostrar Dicas</button><ul class='tips' id='tips_10'><li>❌ China</li><li>❌ Great Wall</li><li>❌ Forbidden City</li><li>❌ Temple</li><li>❌ Olympic</li></ul></div><div class='card'><div id='btn_11' class='hidden-name' onclick='reveal(11)'>Mostrar Cidade</div><h2 id='name_11' style='display:none;'>Los Angeles</h2><button onclick='showTips(11)'>Mostrar Dicas</button><ul class='tips' id='tips_11'><li>❌ Hollywood</li><li>❌ Stars</li><li>❌ Movies</li><li>❌ California</li><li>❌ Beach</li></ul></div><div class='card'><div id='btn_12' class='hidden-name' onclick='reveal(12)'>Mostrar Cidade</div><h2 id='name_12' style='display:none;'>Berlin</h2><button onclick='showTips(12)'>Mostrar Dicas</button><ul class='tips' id='tips_12'><li>❌ Germany</li><li>❌ Wall</li><li>❌ History</li><li>❌ Brandenburger Gate</li><li>❌ Cold War</li></ul></div><div class='card'><div id='btn_13' class='hidden-name' onclick='reveal(13)'>Mostrar Cidade</div><h2 id='name_13' style='display:none;'>Amsterdam</h2><button onclick='showTips(13)'>Mostrar Dicas</button><ul class='tips' id='tips_13'><li>❌ Netherlands</li><li>❌ Canals</li><li>❌ Bikes</li><li>❌ Tulips</li><li>❌ Windmills</li></ul></div><div class='card'><div id='btn_14' class='hidden-name' onclick='reveal(14)'>Mostrar Cidade</div><h2 id='name_14' style='display:none;'>Cape Town</h2><button onclick='showTips(14)'>Mostrar Dicas</button><ul class='tips' id='tips_14'><li>❌ South Africa</li><li>❌ Table Mountain</li><li>❌ Penguins</li><li>❌ Ocean</li><li>❌ Safari</li></ul></div></body></html>
